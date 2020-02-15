@@ -1,4 +1,5 @@
 - [Home](https://github.com/BigETI/DGFSharp/wiki)
 - [DGF file format](DGF%20file%20format)
+- [Encryption](Encryption)
 - [Items](Items)
 - [Tiles](Tiles)

@@ -30,10 +30,7 @@ This documentation was created from reverse engineering DGF files, which are gar
 
 ## Encrypted edit password ([String](String))
 
-## Encrypted play password (Number of characters + 1 bytes)
-
-1. Encrypted play password length (1 byte)
-2. Encrypted play password (Encrypted play password length bytes)
+## Encrypted play password ([String](String))
 
 ## Encrypted apply play password until garden number ([String](String))
 

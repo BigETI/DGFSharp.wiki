@@ -2,4 +2,5 @@
 - [Cryptography](Cryptography)
 - [DGF file format](DGF%20file%20format)
 - [Items](Items)
+- [String](String)
 - [Tiles](Tiles)

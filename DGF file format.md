@@ -12,10 +12,7 @@ This documentation was created from reverse engineering DGF files, which are gar
 0x04076701
 ```
 
-## Game name (Number of characters + 1 bytes)
-
-1. Game name length (1 byte)
-2. Game name (Game name length bytes)
+## Game name ([String](String))
 
 ```
 "FB: Daisy's Garden 2"
@@ -31,37 +28,22 @@ This documentation was created from reverse engineering DGF files, which are gar
 0x000007
 ```
 
-## Encrypted edit password (Number of characters + 1 bytes)
-
-1. Encrypted edit password length (1 byte)
-2. Encrypted edit password (Encrypted edit password length bytes)
+## Encrypted edit password ([String](String))
 
 ## Encrypted play password (Number of characters + 1 bytes)
 
 1. Encrypted play password length (1 byte)
 2. Encrypted play password (Encrypted play password length bytes)
 
-## Encrypted apply play password until garden number (Number of characters + 1 bytes)
+## Encrypted apply play password until garden number ([String](String))
 
 A number string is encrypted with the same algorithm passwords are encrypted.
 
-1. Encrypted apply play password until garden number length (1 byte)
-2. Encrypted apply play password until garden number (Encrypted apply play password until garden number length)
+## Author name ([String](String))
 
-## Author name (Number of characters + 1 bytes)
+## Comments ([String](String))
 
-1. Author name length (1 byte)
-2. Author name (Author name length bytes)
-
-## Comments (Number of characters + 1 bytes)
-
-1. Comments length (1 byte)
-2. Comments (Comments length bytes)
-
-## Garden 1 MIDI path (Number of characters + 1 bytes)
-
-1. Garden 1 MIDI path length (1 byte)
-2. Garden 1 MIDI path (Garden 1 MIDI path length bytes)
+## Garden 1 MIDI path ([String](String))
 
 ## Number of garden (2 bytes)
 
@@ -95,15 +77,9 @@ A number string is encrypted with the same algorithm passwords are encrypted.
 
 # Garden
 
-## Garden name (Number of characters + 1 bytes)
+## Garden name ([String](String))
 
-1. Level name length (1 byte)
-2. Level name (Level name length bytes)
-
-## Garden MIDI path (Number of characters + 1 bytes)
-
-1. Garden MIDI path length (1 byte)
-2. Garden MIDI path (Garden MIDI path length bytes)
+## Garden MIDI path ([String](String))
 
 ## Garden width (2 bytes)
 
@@ -325,7 +301,4 @@ Parameters with -1 mean they are infinite in size
 
 ### Flower (0 bytes)
 
-### Question mark (Number of characters + 1 bytes)
-
-1. Tip text length (1 byte)
-2. Tip text (Tip text length bytes)
+### Question mark ([String](String))
